@@ -39,8 +39,8 @@ under the License.
     <top.dir>${project.basedir}/..</top.dir>
     <project.build.targetJdk>1.7</project.build.targetJdk>
 
-    <dep.commons-lang.version>2.4</dep.commons-lang.version>
-    <dep.protobuf.version>2.5.0</dep.protobuf.version>
+    <dep.commons-lang.version>2.6</dep.commons-lang.version>
+    <dep.protobuf.version>3.25.5</dep.protobuf.version>
     <dep.javassist.version>3.18.1-GA</dep.javassist.version>
     <dep.velocity.version>1.7</dep.velocity.version>
 
